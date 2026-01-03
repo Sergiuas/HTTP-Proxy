@@ -79,5 +79,3 @@ Note over Proxy: Read response
 Proxy->>Client: Send response
 ```
 
-##
-_Project completed within the PSO course by Amzuloiu Sergiu and Racianu Gabriel under the guidance of Vaman Adina._
